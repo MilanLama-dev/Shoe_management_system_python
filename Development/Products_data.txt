@@ -1,0 +1,4 @@
+Loafer Light, GoldStar,220,1000,domestic
+Inigo 732, Caliber,80,2800,domestic
+Lite Racer, Adidas,200,7000,international
+Reebok r7,Reebok,180,9000,international
